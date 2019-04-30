@@ -9,7 +9,7 @@
    pip install pyCrypto
    ```
 
-   如果`python -c "from oauth2client import crypt"`没有错误怎说明pyCrypto包安装成功了。
+   如果`python -c "from oauth2client import crypt"`没有错误就说明pyCrypto包安装成功了。
 3. 安装earthengine-api。
 
    ```
